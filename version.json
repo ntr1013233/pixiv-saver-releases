@@ -1,6 +1,6 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64",
   "encoding": "base64",
-  "notes": "ウォッチリストへの追加を簡単にしました（Pixivの作者・作品ページのボタン、作品URLの貼り付け、ライブラリからの追加）"
+  "notes": "シリーズウォッチを追加しました（シリーズページ・小説ページのボタン、URL貼り付け、リーダーから追加）。ライブラリにサムネイル表示を追加し、縮小サムネイルで表示を軽くしました"
 }
