@@ -1,6 +1,6 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64",
   "encoding": "base64",
-  "notes": "作者・リスト管理の閉じるボタンを上部に固定し、一括保存が自動で次のページへ進むようにしました"
+  "notes": "ウォッチリストへの追加を簡単にしました（Pixivの作者・作品ページのボタン、作品URLの貼り付け、ライブラリからの追加）"
 }
