@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64",
   "encoding": "base64",
-  "notes": "初版。イラスト・漫画・うごイラ・小説の一括保存、シリーズ全話保存、ライブラリと小説リーダー、作者リスト、NASミラー、失敗リスト、GitHub自動更新の仕組み"
+  "notes": "原寸画像の取得を強化し、アプリのアイコンをPixivブルーのPに変更しました"
 }
