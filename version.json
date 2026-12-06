@@ -1,6 +1,6 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64",
   "encoding": "base64",
-  "notes": "原寸画像の取得を強化し、アプリのアイコンをPixivブルーのPに変更しました"
+  "notes": "投稿文（キャプション）を表示し、Pixivの元のタグで絞り込めるようにしました"
 }
