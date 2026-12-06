@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64",
   "encoding": "base64",
-  "notes": "うごイラ再生、ブックマーク差分保存、作者ウォッチリスト、シリーズ新話チェック、小説リーダーの縦書き・しおり、削除チェックを追加しました"
+  "notes": "作者・リスト管理の閉じるボタンを上部に固定し、一括保存が自動で次のページへ進むようにしました"
 }
