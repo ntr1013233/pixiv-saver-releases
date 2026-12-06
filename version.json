@@ -1,6 +1,6 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64",
   "encoding": "base64",
-  "notes": "投稿文（キャプション）を表示し、Pixivの元のタグで絞り込めるようにしました"
+  "notes": "拡大表示で画像をもう一度クリックすると、投稿文とタグを隠して全画面表示になるようにしました"
 }
