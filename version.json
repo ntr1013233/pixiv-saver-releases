@@ -1,1 +1,1 @@
-{"version": "0.2.4", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリー生成を追加しました。NAS同期後にスマホ用ギャラリー（index.html）を自動生成し、NASのWebサーバー経由でスマホのブラウザから作品を閲覧できます（小説は本文も読めます）。"}
+{"version": "0.2.5", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリーを改善しました。拡大表示で画像をタップすると全画面表示になり、もう一度タップで戻ります。小説は読書モードで開くようになり、本文が画面全体でスクロールして読めます（文字サイズ「小 / 標準 / 大」切替つき）。"}
