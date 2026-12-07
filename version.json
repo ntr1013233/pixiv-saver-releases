@@ -1,6 +1,1 @@
-{
-  "version": "0.2.3",
-  "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64",
-  "encoding": "base64",
-  "notes": "シリーズウォッチを追加しました（シリーズページ・小説ページのボタン、URL貼り付け、リーダーから追加）。ライブラリにサムネイル表示を追加し、縮小サムネイルで表示を軽くしました"
-}
+{"version": "0.2.4", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリー生成を追加しました。NAS同期後にスマホ用ギャラリー（index.html）を自動生成し、NASのWebサーバー経由でスマホのブラウザから作品を閲覧できます（小説は本文も読めます）。"}
