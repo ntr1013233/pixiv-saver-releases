@@ -1,1 +1,1 @@
-{"version": "0.2.5", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリーを改善しました。拡大表示で画像をタップすると全画面表示になり、もう一度タップで戻ります。小説は読書モードで開くようになり、本文が画面全体でスクロールして読めます（文字サイズ「小 / 標準 / 大」切替つき）。"}
+{"version": "0.2.6", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "ライブラリ表示を軽量化しました。グリッド／リスト表示は200件ずつ表示するようになり、小説本文は読むとき・本文検索するときだけ読み込みます。作品数が多いほど起動・再読み込み・検索が速くなります。"}
