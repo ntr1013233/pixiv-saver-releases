@@ -1,1 +1,1 @@
-{"version": "0.2.6", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "ライブラリ表示を軽量化しました。グリッド／リスト表示は200件ずつ表示するようになり、小説本文は読むとき・本文検索するときだけ読み込みます。作品数が多いほど起動・再読み込み・検索が速くなります。"}
+{"version": "0.2.7", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "ライブラリの初期表示を高速化しました。前回の表示内容をキャッシュして即座に表示し、最新状態への更新は裏側で行います。また、Pixiv閲覧ウィンドウで保存済みの作品のサムネイルと作品ページに「保存済み」バッジが表示されるようになりました。"}
