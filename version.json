@@ -1,1 +1,1 @@
-{"version": "0.2.10", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "ウォッチ追加に失敗した理由をボタンに表示するようにしました。"}
+{"version": "0.2.11", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "ウォッチリストが50人を超えると再起動時に切り捨てられて登録が消える問題を修正しました。"}
