@@ -1,1 +1,1 @@
-{"version": "0.2.9", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "ウォッチリスト（50人まで）とシリーズウォッチ（50件まで）の制限をなくしました。何人でも追加できます。"}
+{"version": "0.2.10", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "ウォッチ追加に失敗した理由をボタンに表示するようにしました。"}
