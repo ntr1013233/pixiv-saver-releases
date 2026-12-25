@@ -1,1 +1,1 @@
-{"version": "0.2.8", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリー（スマホのブラウザで見る画面）にアプリのライブラリ機能を持たせました。種類・作者・リスト・タグ・お気に入り・未読・削除済みの絞り込み、作者でグループ化、並び替え、カード／サムネイル／リスト表示、うごイラ再生に対応。小説は全文読書・縦書き・シリーズ前後移動・読書位置の記憶に対応しました。反映にはNAS同期（ギャラリー再生成）が必要です。"}
+{"version": "0.2.9", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "ウォッチリスト（50人まで）とシリーズウォッチ（50件まで）の制限をなくしました。何人でも追加できます。"}
