@@ -1,1 +1,1 @@
-{"version": "0.2.13", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "NASへの安全移行ボタンを追加しました。PC側データをNASと全ファイル照合し、足りない分をコピーしてからPC側をゴミ箱へ移動してNAS直接保存に切り替えます。照合に失敗したらPC側は消しません。"}
+{"version": "0.2.12", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "作者リスト（50件まで・1リスト500作者まで）に残っていた上限をなくしました。旧上限を超えて登録しても再起動で切り捨てられません。"}
