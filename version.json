@@ -1,1 +1,1 @@
-{"version": "0.2.12", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "作者リスト（50件まで・1リスト500作者まで）に残っていた上限をなくしました。旧上限を超えて登録しても再起動で切り捨てられません。"}
+{"version": "0.2.14", "url": "https://raw.githubusercontent.com/ntr1013233/pixiv-saver-releases/main/pixiv-saver-update.zip.b64", "encoding": "base64", "notes": "NAS安全移行の安全点検修正。移行中に新しく保存されたファイルも照合し直してからPC側を消し、消す直前にもう一度隔離して最終照合します。読み取れないフォルダや同サイズで内容が違うメタデータも検出して中止・再コピーし、削除済みゴミ箱フォルダはNASへコピーしません。保存・同期中は移行を開始できません。移行中は拡張機能での保存も止めてください。"}
